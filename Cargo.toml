@@ -43,7 +43,7 @@ unexpected_cfgs = { level = "warn", check-cfg = [
 async-executor = "1.5.1"
 
 [target.'cfg(windows)'.dev-dependencies.windows-sys]
-version = "0.61"
+version = "0.101"
 default-features = false
 features = [
     "Win32_Foundation",
