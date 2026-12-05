@@ -1,3 +1,9 @@
+# Version 2.6.0
+
+- Bump MSRV to 1.85. (#109)
+- Fix `CommandExt::{uid,gid}` argument type mismatch on QNX. (#105)
+- Update to `windows-sys` v0.101. (#110)
+
 # Version 2.5.0
 
 - Bump MSRV to 1.71. (#106)
